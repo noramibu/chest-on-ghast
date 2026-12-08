@@ -29,14 +29,10 @@
       {
         "id": "java",
         "versions": ">=${java_version}"
-      },
-      {
-        "id": "fabric-api",
-        "versions": "*"
       }
     ],
     "entrypoints": {
-      "init": "me.noramibu.ChestOnGhastQuilt"
+      "main": "me.noramibu.ChestOnGhastQuilt"
     }
   },
   "mixin": [
